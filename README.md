@@ -1,55 +1,37 @@
-# OMR Hub Website
+# OMR Hub website
 
-Simple static website for App Store Connect requirements.
+Static HTML for the OMR Hub landing page and privacy policy.
 
-## Files Included
-- `index.html` - Main landing/support page
-- `privacy.html` - Privacy Policy page
-- `README.md` - This file
+Repository: [Jordan-Ryan/omr-hub-website](https://github.com/Jordan-Ryan/omr-hub-website)
 
-## Hosting Options
+## Files
 
-### Option 1: GitHub Pages (Free & Recommended)
-1. Create a new GitHub repository called `omr-hub-website`
-2. Upload these files to the repository
-3. Go to Settings → Pages → Source: Deploy from a branch
-4. Select main branch and save
-5. Your URLs will be:
-   - Support/Marketing: `https://yourusername.github.io/omr-hub-website/`
-   - Privacy Policy: `https://yourusername.github.io/omr-hub-website/privacy.html`
+| File | What it is |
+| --- | --- |
+| `index.html` | Landing page. Support section mailto is `Jordan.Ryan50@gmail.com`. Links to `privacy.html`. |
+| `privacy.html` | Privacy policy. Same mailto. The page text says "Last updated: November 2025". |
+| `CNAME` | Two comment lines. The commented hostname is `omrhub.com`. GitHub Pages reports no custom domain. |
+| `README.md` | This file. |
+| `AGENTS.md` | Notes for coding agents working in this repo. |
+| `docs/STATE.md` | File list and Pages settings checked against `main`. |
 
-### Option 2: Netlify (Free)
-1. Go to https://netlify.com
-2. Drag and drop the entire folder to deploy
-3. Get your custom URLs
+## GitHub Pages
 
-### Option 3: Vercel (Free)
-1. Go to https://vercel.com
-2. Upload the folder
-3. Get your custom URLs
+Pages publishes this repository from the root of `main` (legacy build, HTTPS enforced). There is no custom domain on the Pages site.
 
-## App Store Connect URLs
+- Landing page: https://jordan-ryan.github.io/omr-hub-website/
+- Privacy policy: https://jordan-ryan.github.io/omr-hub-website/privacy.html
 
-Once hosted, use these URLs in App Store Connect:
+The Pages workflow is the GitHub-managed `pages-build-deployment` workflow. This repository does not contain a workflow file. A push to `main` is what that source publishes, including the Markdown files in the tree.
 
-**Contact Information:**
-- Support URL: `https://yourdomain.com/` (or GitHub Pages URL)
-- Marketing URL: `https://yourdomain.com/` (same as support)
+`docs/STATE.md` records the Pages API values and the commit those URLs were compared with.
 
-**App Privacy:**
-- Privacy Policy URL: `https://yourdomain.com/privacy.html`
+## Setup and run
 
-**Copyright Information:**
-- Enter in App Information: "© 2025 OMR Hub. All rights reserved."
+This repository has no dependency manifest, lockfile, build script, or test script.
 
-## Customization
-Edit the HTML files to:
-- Change email addresses
-- Add your logo
-- Customize styling
-- Add more content
+Open `index.html` in a browser to view the landing page. The privacy policy link is the relative path `privacy.html`.
 
-## Important Notes
-- URLs must use HTTPS
-- Pages must be publicly accessible (no login required)
-- Keep pages updated if your policies change
+## Contact address
+
+`index.html` and `privacy.html` both use `Jordan.Ryan50@gmail.com`.
